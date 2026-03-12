@@ -1,0 +1,502 @@
+/* 
+   ========================================================
+   Estilos principales de Griffterz
+   Proyecto educativo de tienda de videojuegos
+   ========================================================
+*/
+
+/* Reseteo básico para todos los elementos */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Variables de color para mantener un diseño coherente y "gamer" */
+:root {
+    --bg-color: #121212;          /* Fondo oscuro profundo */
+    --header-bg: #1a1a2e;         /* Fondo azul oscuro para la barra superior */
+    --text-color: #ffffff;        /* Texto principal blanco puro */
+    --text-muted: #b0b0b0;        /* Texto secundario grisáceo */
+    --accent-color: #e94560;      /* Color magenta/rojo para detalles y botones */
+    --accent-hover: #d23851;      /* Color al pasar el ratón por encima del botón */
+    --card-bg: #1f1f2e;           /* Fondo grisáceo oscuro para las tarjetas de juegos */
+    --font-main: 'Roboto', sans-serif;
+    --font-heading: 'Teko', sans-serif; /* Texto estilizado para títulos */
+}
+
+/* Estilos globales (cuerpo de la página) */
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: var(--font-main);
+    line-height: 1.6;
+}
+
+/* ================================
+   1. BARRA SUPERIOR (HEADER)
+   ================================ */
+.header {
+    background-color: var(--header-bg);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--accent-color); /* Línea inferior colorida */
+    position: sticky; /* Se queda pegada arriba al hacer scroll */
+    top: 0;
+    z-index: 100; /* Asegura que la barra siempre esté por encima del resto */
+}
+
+/* Logo (nombre de la tienda) */
+.logo a {
+    font-family: var(--font-heading);
+    font-size: 3.2rem;
+    color: #fff; /* Texto principal en blanco */
+    text-decoration: none;
+    letter-spacing: 3px;
+    font-style: italic; /* Inclinación "gamer" / deportiva */
+    text-transform: uppercase;
+    
+    /* Efecto Neón / Resplandor "Glow" */
+    text-shadow: 
+        0 0 5px var(--accent-color), 
+        0 0 10px var(--accent-color), 
+        0 0 20px var(--accent-color), 
+        0 0 40px rgba(233, 69, 96, 0.5); /* Sombra más grande y sutil por debajo */
+        
+    transition: all 0.3s ease; /* Transición suave para el efecto al pasar el ratón */
+}
+
+/* Efecto al pasar el ratón por encima del logo */
+.logo a:hover {
+    color: var(--accent-color);
+    text-shadow: 
+        0 0 5px #fff, 
+        0 0 15px #fff, 
+        0 0 25px var(--accent-hover),
+        0 0 50px var(--accent-hover);
+    transform: scale(1.05); /* Que se haga ligeramente más grande */
+    display: inline-block; /* Necesario para que el scale funcione bien en enlaces */
+}
+
+/* Barra de búsqueda */
+.search-bar {
+    display: flex;
+    flex-grow: 1; /* Ocupa el espacio disponible */
+    max-width: 500px;
+    margin: 0 20px;
+}
+
+/* Caja de texto donde escribimos */
+.search-bar input {
+    width: 100%;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px 0 0 5px; /* Bordes redondeados solo a la izquierda */
+    outline: none;
+    font-family: var(--font-main);
+    font-size: 1rem;
+}
+
+/* Botón de buscar */
+.search-bar button {
+    padding: 10px 20px;
+    background-color: var(--accent-color);
+    color: white;
+    border: none;
+    border-radius: 0 5px 5px 0; /* Bordes redondeados solo a la derecha */
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.search-bar button:hover {
+    background-color: var(--accent-hover);
+}
+
+/* Botones arriba a la derecha (login y carrito) */
+.user-options {
+    display: flex;
+    gap: 15px; /* Espacio entre botones */
+}
+
+/* ================================
+   2. BOTONES GENERALES
+   ================================ */
+.btn {
+    padding: 10px 20px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: none;
+    display: inline-block;
+}
+
+/* Botón transparente con borde de color */
+.btn-login {
+    background-color: transparent;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+}
+
+.btn-login:hover {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+/* Botón relleno de color */
+.btn-cart, .btn-primary {
+    background-color: var(--accent-color);
+    color: white;
+}
+
+.btn-cart:hover, .btn-primary:hover {
+    background-color: var(--accent-hover);
+}
+
+.btn-primary {
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+.btn-primary:hover {
+    transform: scale(1.05); /* Efecto de agrandarse ligeramente */
+}
+
+/* ================================
+   3. SECCIÓN HERO (CARRUSEL)
+   ================================ */
+.hero-carousel {
+    position: relative;
+    height: 500px;
+    width: 100%;
+    overflow: hidden;
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.carousel-slide {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    z-index: 1; /* Ocultadas por defecto */
+}
+
+/* Solo la diapositiva activa se muestra */
+.carousel-slide.active {
+    opacity: 1;
+    z-index: 2; /* Por encima de las demás */
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 0 20px;
+    /* Pequeña animación para que el texto entre suavemente */
+    transform: translateY(30px);
+    opacity: 0;
+    transition: all 0.8s ease-out 0.3s; /* El texto aparece un poco después de la imagen */
+}
+
+.carousel-slide.active .hero-content {
+    transform: translateY(0);
+    opacity: 1;
+}
+
+.hero-content h1 {
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    color: white;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 10px rgba(0,0,0,0.9);
+    line-height: 1;
+}
+
+.hero-content p {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+    color: #f0f0f0;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.8);
+}
+
+/* Etiqueta pequeñita encima del título */
+.tag {
+    display: inline-block;
+    background-color: var(--accent-color);
+    color: white;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+/* Controles del carrusel */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: rgba(0, 0, 0, 0.6);
+    color: white;
+    border: none;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    font-size: 1.5rem;
+    cursor: pointer;
+    z-index: 10;
+    transition: background 0.3s, transform 0.2s;
+    backdrop-filter: blur(5px);
+}
+
+.carousel-btn:hover {
+    background: var(--accent-color);
+    transform: translateY(-50%) scale(1.1);
+}
+
+.prev-btn { left: 20px; }
+.next-btn { right: 20px; }
+
+/* Puntitos de abajo */
+.carousel-dots {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 10px;
+    z-index: 10;
+}
+
+.dot {
+    width: 12px;
+    height: 12px;
+    background-color: rgba(255, 255, 255, 0.4);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.dot.active {
+    background-color: var(--accent-color);
+    transform: scale(1.3);
+    box-shadow: 0 0 10px var(--accent-color);
+}
+
+/* ================================
+   4. CONTENIDO PRINCIPAL Y CUADRÍCULAS
+   ================================ */
+.main-content {
+    max-width: 1200px; /* Ancho máximo para evitar que se estire demasiado en pantallas grandes */
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+.section {
+    margin-bottom: 60px;
+}
+
+.section h2 {
+    font-family: var(--font-heading);
+    font-size: 2.8rem;
+    border-left: 5px solid var(--accent-color);
+    padding-left: 15px;
+    margin-bottom: 30px;
+    color: white;
+}
+
+/* Usamos CSS Grid (Cuadrícula) para colocar las tarjetas de juegos organizadas */
+.grid-container {
+    display: grid;
+    /* Adapta las columnas según el espacio: mínimo 280px, máximo 1 fracción */
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+/* ================================
+   5. TARJETAS DE VIDEOJUEGOS (MEJORADAS)
+   ================================ */
+.game-card {
+    background-color: var(--card-bg);
+    border-radius: 12px; /* Bordes un poco más suaves */
+    overflow: hidden;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); /* Animación elástica */
+    box-shadow: 0 5px 15px rgba(0,0,0,0.4);
+    display: flex;
+    flex-direction: column;
+    position: relative; /* Para poder colocar elementos absolutos dentro */
+}
+
+.game-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(233, 69, 96, 0.4);
+    border: 1px solid var(--accent-color); /* Borde sutil que aparece al hacer hover */
+}
+
+/* El contenedor de la imagen nos permite hacer un efecto de zoom sin que la imagen se salga de la tarjeta */
+.card-image-wrapper {
+    position: relative;
+    width: 100%;
+    /* Altura ajustada para simular una caja física de videojuego (formato 3:4 aprox) */
+    aspect-ratio: 3/4;
+    overflow: hidden;
+}
+
+/* Imagen de portada del juego */
+.card-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease; /* Transición suave para el zoom */
+}
+
+.game-card:hover .card-image-wrapper img {
+    transform: scale(1.1); /* Efecto zoom in al hacer hover en toda la tarjeta */
+}
+
+/* Puntuación flotante (Rating) */
+.card-rating {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: rgba(0, 0, 0, 0.8);
+    color: #ffd700; /* Amarillo oro para la estrella */
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    backdrop-filter: blur(5px); /* Efecto cristal borroso moderno */
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Contenedor de la info dentro de la tarjeta */
+.game-info {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1; /* Ocupa el resto del espacio */
+    background: linear-gradient(180deg, transparent 0%, rgba(31, 31, 46, 1) 20%);
+    margin-top: -10px; /* Sube un poco para superponerse a la imagen */
+    position: relative;
+    z-index: 2; /* Asegura que la info esté por encima de la imagen */
+}
+
+.game-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 5px;
+    color: white;
+    font-family: var(--font-heading);
+    letter-spacing: 1px;
+}
+
+.game-info .platform {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+/* Parte inferior de la info (Precio y Botón en la misma línea) */
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: auto; /* Empuja esto siempre abajo del todo */
+}
+
+.card-bottom .price {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: white;
+}
+
+/* Botón de compra animado y compacto */
+.btn-buy {
+    background-color: transparent;
+    border: 2px solid var(--accent-color);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 25px; /* Botón en forma de píldora */
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    overflow: hidden;
+    position: relative;
+    font-size: 0.9rem;
+}
+
+/* Fondo que se desliza desde la izquierda */
+.btn-buy::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    background-color: var(--accent-color);
+    transition: width 0.3s ease;
+    z-index: -1; /* Se pone detrás del texto */
+}
+
+.btn-buy:hover::before {
+    width: 100%;
+}
+
+.btn-buy:hover {
+    box-shadow: 0 0 10px var(--accent-color);
+}
+
+/* ================================
+   6. PIE DE PÁGINA (FOOTER)
+   ================================ */
+.footer {
+    background-color: var(--header-bg);
+    text-align: center;
+    padding: 30px 20px;
+    margin-top: 30px;
+    border-top: 2px solid #333;
+}
+
+.footer p {
+    color: var(--text-muted);
+    margin-bottom: 5px;
+}
+
+/* ================================
+   7. DISEÑO ADAPTABLE A MÓVILES
+   ================================ */
+@media (max-width: 768px) {
+    /* Convertimos la barra superior en una columna en móviles */
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .search-bar {
+        width: 100%;
+        max-width: none;
+        margin: 5px 0;
+    }
+    
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+    
+    .hero {
+        height: 350px;
+    }
+}
