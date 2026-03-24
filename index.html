@@ -8,11 +8,10 @@
     <!-- Enlace a nuestra hoja de estilos -->
     <link rel="stylesheet" href="style.css">
     
-    <!-- Fuentes de Google Fonts para darle un toque "gamer" moderno -->
-    <!-- 'Roboto' para leer texto largo y 'Teko' para los títulos grandes -->
+    <!-- Fuentes de Google Fonts para darle un toque "gamer" moderno y súper profesional -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&family=Teko:wght@500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -34,7 +33,7 @@
         <!-- Opciones de usuario y carrito de compra -->
         <div class="user-options">
             <a href="#" class="btn btn-login">Iniciar Sesión / Perfil</a>
-            <a href="#" class="btn btn-cart">🛒 Carrito (0)</a>
+            <a href="#" class="btn btn-cart"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg> Carrito (0)</a>
         </div>
     </header>
 
@@ -43,70 +42,134 @@
          ================================ -->
     <section class="hero-carousel">
         
-        <!-- Diapositiva 1: Resident Evil 9 (Village Art) -->
-        <div class="carousel-slide active" style="background-image: linear-gradient(rgba(26, 26, 46, 0.5), rgba(18, 18, 18, 0.9)), url('https://upload.wikimedia.org/wikipedia/commons/2/23/Resident_Evil_Village_logo.svg'); background-size: contain;">
-            <div class="hero-content">
-                <span class="tag">PRÓXIMO LANZAMIENTO</span>
-                <h1>Resident Evil 9</h1>
-                <p>El terror de supervivencia vuelve más oscuro y letal que nunca. Reserva ya.</p>
-                <a href="#destacados" class="btn btn-primary">Reservar Ahora - 69.99€</a>
+        <!-- Controles Radios CSS Ocultos para interacciones sin JS -->
+        <input type="radio" name="carousel" id="slide1" checked>
+        <input type="radio" name="carousel" id="slide2">
+        <input type="radio" name="carousel" id="slide3">
+
+        <!-- Diapositiva 1: Resident Evil 9 -->
+        <div class="carousel-slide slide-1">
+            <div class="slide-bg" style="background-image: url('images/re9.png');"></div>
+            <div class="slide-content-wrapper">
+                <img src="images/re9.png" alt="Resident Evil 9" class="slide-img">
+                <div class="hero-content">
+                    <span class="tag">PRÓXIMO LANZAMIENTO</span>
+                    <h1>Resident Evil 9</h1>
+                    <p>El terror de supervivencia vuelve más oscuro y letal que nunca. Reserva ya.</p>
+                    <a href="#destacados" class="btn btn-primary">Reservar Ahora - 69.99€</a>
+                </div>
             </div>
         </div>
 
-        <!-- Diapositiva 2: Pokemon Pokopia -->
-        <div class="carousel-slide" style="background-image: linear-gradient(rgba(26, 26, 46, 0.3), rgba(18, 18, 18, 0.9)), url('https://upload.wikimedia.org/wikipedia/en/9/91/Pok%C3%A9mon_Legends_Z-A_Logo.png'); background-size: contain;">
-            <div class="hero-content">
-                <span class="tag" style="background-color: #ffcb05; color: #333;">NUEVO MUNDO ABIERTO</span>
-                <h1>Pokémon Leyendas: Z-A</h1>
-                <p>Explora la nueva región mística llena de criaturas por descubrir e historias inolvidables.</p>
-                <a href="#destacados" class="btn btn-primary" style="background-color: #3b4cca;">Ver Ediciones - 59.99€</a>
+        <!-- Diapositiva 2: Pokemon Legends: ZA -->
+        <div class="carousel-slide slide-2">
+            <div class="slide-bg" style="background-image: url('images/pokemon_za.png');"></div>
+            <div class="slide-content-wrapper">
+                <img src="images/pokemon_za.png" alt="Pokémon Leyendas: Z-A" class="slide-img">
+                <div class="hero-content">
+                    <span class="tag" style="background-color: #ffcb05; color: #333;">NUEVO MUNDO ABIERTO</span>
+                    <h1>Pokémon Leyendas: Z-A</h1>
+                    <p>Explora la nueva región mística llena de criaturas por descubrir e historias inolvidables.</p>
+                    <a href="#destacados" class="btn btn-primary" style="background-color: #3b4cca;">Ver Ediciones - 59.99€</a>
+                </div>
             </div>
         </div>
 
-        <!-- Diapositiva 3: Helldivers 2 -->
-        <div class="carousel-slide" style="background-image: linear-gradient(rgba(26, 26, 46, 0.7), rgba(18, 18, 18, 0.9)), url('https://upload.wikimedia.org/wikipedia/en/9/90/Helldivers_2_cover.jpg');">
-            <div class="hero-content">
-                <span class="tag" style="background-color: #4ade80; color: #000;">EN OFERTA -30%</span>
-                <h1>Helldivers 2</h1>
-                <p>Por la democracia gestionada. Únete a la guerra galáctica más explosiva.</p>
-                <a href="#destacados" class="btn btn-primary" style="background-color: #4ade80; color: #000;">Comprar - 27.99€</a>
+        <!-- Diapositiva 3: Absolum -->
+        <div class="carousel-slide slide-3">
+            <div class="slide-bg" style="background-image: url('images/absolum.png');"></div>
+            <div class="slide-content-wrapper">
+                <img src="images/absolum.png" alt="Absolum" class="slide-img">
+                <div class="hero-content">
+                    <span class="tag" style="background-color: #4ade80; color: #000;">NUEVO LANZAMIENTO</span>
+                    <h1>Absolum</h1>
+                    <p>Un beat 'em up con gráficos impresionantes y jugabilidad roguelike adictiva.</p>
+                    <a href="#destacados" class="btn btn-primary" style="background-color: #4ade80; color: #000;">Comprar - 27.99€</a>
+                </div>
             </div>
         </div>
 
-        <!-- Botones de navegación del carrusel -->
-        <button class="carousel-btn prev-btn">❮</button>
-        <button class="carousel-btn next-btn">❯</button>
-        
-        <!-- Indicadores de puntos (dots) -->
+        <!-- Contenedor Flechas Laterales de Navegación -->
+        <div class="carousel-arrows">
+            <div class="arrow arrow-1">
+                <label for="slide3" class="prev-arrow">❮</label>
+                <label for="slide2" class="next-arrow">❯</label>
+            </div>
+            <div class="arrow arrow-2">
+                <label for="slide1" class="prev-arrow">❮</label>
+                <label for="slide3" class="next-arrow">❯</label>
+            </div>
+            <div class="arrow arrow-3">
+                <label for="slide2" class="prev-arrow">❮</label>
+                <label for="slide1" class="next-arrow">❯</label>
+            </div>
+        </div>
+
+        <!-- Contenedor de Puntos de Navegación (Dots) -->
         <div class="carousel-dots">
-            <span class="dot active"></span>
-            <span class="dot"></span>
-            <span class="dot"></span>
+            <label for="slide1" class="dot"></label>
+            <label for="slide2" class="dot"></label>
+            <label for="slide3" class="dot"></label>
         </div>
+
     </section>
 
     <!-- ================================
-         CONTENIDO PRINCIPAL
+         CONTENEDOR DE PÁGINA (SIDEBAR + MAIN)
          ================================ -->
-    <main class="main-content">
+    <div class="page-container">
+        
+        <!-- BARRA LATERAL DE FILTROS -->
+        <aside class="sidebar">
+            <h3>Filtros</h3>
+            
+            <div class="filter-group">
+                <h4>Plataforma</h4>
+                <label><input type="checkbox" checked> PC (Steam / GOG)</label>
+                <label><input type="checkbox"> PlayStation 5</label>
+                <label><input type="checkbox"> Xbox Series X|S</label>
+                <label><input type="checkbox"> Switch</label>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Precio</h4>
+                <label><input type="radio" name="price"> Menos de 10€</label>
+                <label><input type="radio" name="price"> 10€ - 20€</label>
+                <label><input type="radio" name="price"> 20€ - 40€</label>
+                <label><input type="radio" name="price"> Más de 40€</label>
+                <label><input type="radio" name="price" checked> Ver Todos</label>
+            </div>
+            
+            <div class="filter-group">
+                <h4>Género</h4>
+                <label><input type="checkbox" checked> Acción / Aventuras</label>
+                <label><input type="checkbox" checked> Mundo Abierto</label>
+                <label><input type="checkbox"> Deportes y Coches</label>
+                <label><input type="checkbox" checked> Arcade / Lucha</label>
+                <label><input type="checkbox" checked> Estrategia</label>
+            </div>
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
         
         <!-- VIDEOJUEGOS DESTACADOS EN PORTADA -->
         <section id="destacados" class="section">
-            <h2>🔥 Videojuegos Destacados</h2>
+            <h2><svg class="icon-svg fire" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> Videojuegos Destacados</h2>
             <div class="grid-container">
                 
                 <!-- Videojuego 1 -->
                 <article class="game-card">
                     <div class="card-image-wrapper">
                         <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/library_600x900.jpg" alt="Cyberpunk 2077">
-                        <div class="card-rating">⭐ 4.5</div>
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.5</div>
                     </div>
                     <div class="game-info">
                         <h3>Cyberpunk 2077</h3>
-                        <p class="platform">PC Key (Steam)</p>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
                         <div class="card-bottom">
                             <span class="price">29.99 €</span>
-                            <button class="btn btn-buy"><span>Añadir</span><span class="icon">🛒</span></button>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
                         </div>
                     </div>
                 </article>
@@ -115,42 +178,183 @@
                 <article class="game-card">
                     <div class="card-image-wrapper">
                         <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1245620/library_600x900.jpg" alt="Elden Ring">
-                        <div class="card-rating">⭐ 4.9</div>
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.9</div>
                     </div>
                     <div class="game-info">
                         <h3>Elden Ring</h3>
-                        <p class="platform">PC Key (Steam)</p>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                    <div class="card-info">
                         <div class="card-bottom">
                             <span class="price">39.99 €</span>
-                            <button class="btn btn-buy"><span>Añadir</span><span class="icon">🛒</span></button>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
                         </div>
                     </div>
                 </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1086940/library_600x900.jpg" alt="Baldur's Gate 3">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.9</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Baldur's Gate 3</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <span class="price">59.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/library_600x900.jpg" alt="The Witcher 3">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.8</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>The Witcher 3: Wild Hunt</h3>
+                        <p class="platform">PC, PS5, Xbox, Switch</p>
+                        <div class="card-bottom">
+                            <span class="price">29.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/library_600x900.jpg" alt="Hogwarts Legacy">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.7</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Hogwarts Legacy</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <span class="price">59.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/782330/library_600x900.jpg" alt="DOOM Eternal">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.8</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>DOOM Eternal</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <span class="price">39.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/814380/library_600x900.jpg" alt="Sekiro">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.8</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Sekiro: Shadows Die Twice</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <span class="price">59.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1778820/library_600x900.jpg" alt="Tekken 8">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.6</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>TEKKEN 8</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <span class="price">69.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1687950/library_600x900.jpg" alt="Persona 5 Royal">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.9</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Persona 5 Royal</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <span class="price">59.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/library_600x900.jpg" alt="Street Fighter 6">
+                        <div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"></path></svg> 4.8</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Street Fighter 6</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <span class="price">59.99 €</span>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- SWITCH -->
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Mario+Kart+8" alt="Mario Kart 8"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.9</div></div><div class="game-info"><h3>Mario Kart 8 Deluxe</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">49.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Zelda%0ATotK" alt="Zelda"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.9</div></div><div class="game-info"><h3>Zelda: Tears of the Kingdom</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">59.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Smash+Bros" alt="Smash Bros"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.9</div></div><div class="game-info"><h3>Super Smash Bros. Ultimate</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">59.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Animal%0ACrossing" alt="Animal Crossing"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.8</div></div><div class="game-info"><h3>Animal Crossing: NH</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">49.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Splatoon+3" alt="Splatoon 3"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.7</div></div><div class="game-info"><h3>Splatoon 3</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">49.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Mario%0AOdyssey" alt="Mario Odyssey"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.9</div></div><div class="game-info"><h3>Super Mario Odyssey</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">49.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Metroid%0ADread" alt="Metroid Dread"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.8</div></div><div class="game-info"><h3>Metroid Dread</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">49.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/e60012/white?text=Pokemon%0ASV" alt="Pokemon SV"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.5</div></div><div class="game-info"><h3>Pokémon Escarlata</h3><p class="platform">Nintendo Switch</p><div class="card-bottom"><span class="price">49.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+
+                <!-- PS5 -->
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=Spider-Man+2" alt="SpiderMS2"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.9</div></div><div class="game-info"><h3>Marvel's Spider-Man 2</h3><p class="platform">PlayStation 5</p><div class="card-bottom"><span class="price">69.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=God+of+War" alt="GoW"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.9</div></div><div class="game-info"><h3>God of War Ragnarök</h3><p class="platform">PlayStation 5, PC</p><div class="card-bottom"><span class="price">59.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=Demon's+Souls" alt="Demon"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.8</div></div><div class="game-info"><h3>Demon's Souls</h3><p class="platform">PlayStation 5</p><div class="card-bottom"><span class="price">49.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=Final+Fantasy+16" alt="FFXVI"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.8</div></div><div class="game-info"><h3>Final Fantasy XVI</h3><p class="platform">PlayStation 5, PC</p><div class="card-bottom"><span class="price">69.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=Ratchet+%26+Clank" alt="RnC"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.7</div></div><div class="game-info"><h3>Ratchet & Clank: Rift Apart</h3><p class="platform">PlayStation 5, PC</p><div class="card-bottom"><span class="price">59.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=Returnal" alt="Ret"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.8</div></div><div class="game-info"><h3>Returnal</h3><p class="platform">PlayStation 5, PC</p><div class="card-bottom"><span class="price">59.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=Horizon" alt="Hor"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.9</div></div><div class="game-info"><h3>Horizon Forbidden West</h3><p class="platform">PlayStation 5, PC</p><div class="card-bottom"><span class="price">69.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/003791/white?text=Gran+Turismo+7" alt="GT7"><div class="card-rating"><svg class="icon-svg star" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg> 4.8</div></div><div class="game-info"><h3>Gran Turismo 7</h3><p class="platform">PlayStation 5</p><div class="card-bottom"><span class="price">69.99 €</span><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
 
             </div>
         </section>
 
         <!-- OFERTAS DESTACADAS -->
         <section class="section">
-            <h2>💥 Ofertas Especiales</h2>
+            <h2><svg class="icon-svg lightning" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg> Ofertas Especiales</h2>
             <div class="grid-container">
                 
                 <!-- Oferta 1 -->
                 <article class="game-card discount">
                     <div class="card-image-wrapper">
                         <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/271590/library_600x900.jpg" alt="GTA V">
-                        <div class="card-rating" style="background-color: var(--accent-color); color: white;">🔥 -50%</div>
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -50%</div>
                     </div>
                     <div class="game-info">
                         <h3>Grand Theft Auto V</h3>
-                        <p class="platform">PC Key (Steam)</p>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
                         <!-- Mostramos el precio anterior tachado y el nuevo -->
                         <div class="card-bottom">
                             <div class="prices" style="margin-bottom: 0;">
                                 <span class="old-price">29.99 €</span>
                                 <span class="new-price">14.99 €</span>
                             </div>
-                            <button class="btn btn-buy"><span>Añadir</span><span class="icon">🛒</span></button>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
                         </div>
                     </div>
                 </article>
@@ -159,7 +363,7 @@
                 <article class="game-card discount">
                     <div class="card-image-wrapper">
                         <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1174180/library_600x900.jpg" alt="Red Dead Redemption 2">
-                        <div class="card-rating" style="background-color: var(--accent-color); color: white;">🔥 -65%</div>
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -65%</div>
                     </div>
                     <div class="game-info">
                         <h3>Red Dead Redemption 2</h3>
@@ -169,15 +373,170 @@
                                 <span class="old-price">59.99 €</span>
                                 <span class="new-price">19.99 €</span>
                             </div>
-                            <button class="btn btn-buy"><span>Añadir</span><span class="icon">🛒</span></button>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/library_600x900.jpg" alt="Stardew Valley">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -40%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Stardew Valley</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">14.99 €</span>
+                                <span class="new-price">8.99 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/library_600x900.jpg" alt="Hollow Knight">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -50%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Hollow Knight</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">14.99 €</span>
+                                <span class="new-price">7.49 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/264710/library_600x900.jpg" alt="Subnautica">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -50%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Subnautica</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">29.99 €</span>
+                                <span class="new-price">14.99 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145360/library_600x900.jpg" alt="Hades">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -50%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Hades</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">24.99 €</span>
+                                <span class="new-price">12.49 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/377160/library_600x900.jpg" alt="Fallout 4">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -75%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Fallout 4</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">19.99 €</span>
+                                <span class="new-price">4.99 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/550/library_600x900.jpg" alt="Left 4 Dead 2">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -80%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Left 4 Dead 2</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">9.99 €</span>
+                                <span class="new-price">1.99 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/489830/library_600x900.jpg" alt="Skyrim Special Edition">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -75%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>The Elder Scrolls V: Skyrim</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">39.99 €</span>
+                                <span class="new-price">9.99 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="game-card discount">
+                    <div class="card-image-wrapper">
+                        <img src="https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/library_600x900.jpg" alt="Terraria">
+                        <div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path></svg> -50%</div>
+                    </div>
+                    <div class="game-info">
+                        <h3>Terraria</h3>
+                        <p class="platform">PC, PS5, Xbox Series X|S</p>
+                        <div class="card-bottom">
+                            <div class="prices" style="margin-bottom: 0;">
+                                <span class="old-price">9.99 €</span>
+                                <span class="new-price">4.99 €</span>
+                            </div>
+                            <button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg></span></button>
                         </div>
                     </div>
                 </article>
                 
+                <!-- Xbox -->
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=Halo+Infinite" alt="Halo"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -50%</div></div><div class="game-info"><h3>Halo Infinite</h3><p class="platform">Xbox Series X|S</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">59.99 €</span><span class="new-price">29.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=Forza+Horizon+5" alt="Forza Horizon 5"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -40%</div></div><div class="game-info"><h3>Forza Horizon 5</h3><p class="platform">Xbox Series X|S</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">59.99 €</span><span class="new-price">35.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=Starfield" alt="Starfield"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -30%</div></div><div class="game-info"><h3>Starfield</h3><p class="platform">Xbox Series, PC</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">69.99 €</span><span class="new-price">48.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=M+Flight+Sim" alt="Flight Sim"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -50%</div></div><div class="game-info"><h3>M. Flight Simulator</h3><p class="platform">Xbox Series, PC</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">59.99 €</span><span class="new-price">29.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=Gears+5" alt="Gears 5"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -75%</div></div><div class="game-info"><h3>Gears 5</h3><p class="platform">Xbox Series, PC</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">39.99 €</span><span class="new-price">9.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=Sea+of+Thieves" alt="Sea of Thieves"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -50%</div></div><div class="game-info"><h3>Sea of Thieves</h3><p class="platform">Xbox, PC, PS5</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">39.99 €</span><span class="new-price">19.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=Hi-Fi+RUSH" alt="Hi-Fi RUSH"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -40%</div></div><div class="game-info"><h3>Hi-Fi RUSH</h3><p class="platform">Xbox Series, PC, PS5</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">29.99 €</span><span class="new-price">17.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+                <article class="game-card discount"><div class="card-image-wrapper"><img src="https://placehold.co/600x900/107c10/white?text=Hellblade+II" alt="Hellblade 2"><div class="card-rating" style="background-color: var(--accent-color); color: white;"><svg class="icon-svg fire-small" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></svg> -20%</div></div><div class="game-info"><h3>Senua's Saga</h3><p class="platform">Xbox Series X|S</p><div class="card-bottom"><div class="prices" style="margin-bottom:0;"><span class="old-price">49.99 €</span><span class="new-price">39.99 €</span></div><button class="btn btn-buy"><span>Añadir</span><span class="icon"><svg class="icon-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg></span></button></div></div></article>
+
             </div>
         </section>
 
     </main>
+    </div>
 
     <!-- ================================
          PIE DE PÁGINA (FOOTER)
