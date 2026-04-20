@@ -15,39 +15,92 @@ const ICONS = {
    Las URLs utilizan Steam Static como CDN principal
    ======================================================= */
 const inventory = [
-    { id: 991, title: 'Pokémon Leyendas: Z-A', price: 59.99, coverUrl: 'Eneba-Clone/images/pokemon_za.png', heroBgUrl: 'Eneba-Clone/images/pokemon_za.png', screenshots: ['Eneba-Clone/images/pokemon_za.png'], rating: 4.9, platforms:['sw'], genres:['action', 'rpg'] },
-    { id: 992, title: 'Resident Evil 9', price: 69.99, rating: 4.8, platforms:['pc', 'ps', 'xbox'], genres:['action'], steamId: 3764200, coverUrl: 'https://cdn2.steamgriddb.com/grid/ac64da6a91773c886600862aea6fce25.png' },
-    { id: 993, title: 'Absolum', price: 27.99, rating: 4.6, platforms:['pc'], genres:['action'], steamId: 1904480 },
-    { id: 1, title: "Cyberpunk 2077", price: 29.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "rpg"], rating: 4.5, steamId: 1091500 },
+    { id: 991, title: 'Pokémon Leyendas: Z-A', price: 59.99, coverUrl: 'https://upload.wikimedia.org/wikipedia/en/2/2d/Pokemon_Legends_Z-A_Key_Art_Logo.png', heroBgUrl: 'images/pokemon_za.png', screenshots: ['images/pokemon_za.png'], rating: 4.9, platforms:['sw'], genres:['adventure', 'rpg'] },
+    { id: 992, title: 'Resident Evil 9', price: 69.99, rating: 4.8, platforms:['pc', 'ps', 'xbox'], genres:['action', 'horror', 'survival'], steamId: 3764200, coverUrl: 'https://cdn2.steamgriddb.com/grid/ac64da6a91773c886600862aea6fce25.png' },
+    { id: 993, title: 'Absolum', price: 27.99, rating: 4.6, platforms:['pc'], genres:['action', 'adventure', 'indie'], steamId: 1904480 },
+    { id: 1, title: "Cyberpunk 2077", price: 29.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "rpg", "shooter"], rating: 4.5, steamId: 1091500 },
     { id: 2, title: "Elden Ring", price: 39.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "rpg"], rating: 4.9, steamId: 1245620 },
-    { id: 3, title: "Baldur's Gate 3", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["rpg", "action"], rating: 4.9, steamId: 1086940 },
-    { id: 4, title: "Hogwarts Legacy", price: 59.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "rpg"], rating: 4.7, steamId: 990080 },
-    { id: 5, title: "DOOM Eternal", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action"], rating: 4.8, steamId: 782330 },
-    { id: 6, title: "Sekiro: Shadows Die Twice", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["action"], rating: 4.8, steamId: 814380 },
-    { id: 7, title: "TEKKEN 8", price: 69.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "fighting"], rating: 4.6, steamId: 1778820 },
+    { id: 3, title: "Baldur's Gate 3", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["rpg", "strategy"], rating: 4.9, steamId: 1086940 },
+    { id: 4, title: "Hogwarts Legacy", price: 59.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "adventure", "rpg"], rating: 4.7, steamId: 990080 },
+    { id: 5, title: "DOOM Eternal", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "shooter"], rating: 4.8, steamId: 782330 },
+    { id: 6, title: "Sekiro: Shadows Die Twice", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "adventure"], rating: 4.8, steamId: 814380 },
+    { id: 7, title: "TEKKEN 8", price: 69.99, platforms: ["pc", "ps", "xbox"], genres: ["fighting"], rating: 4.6, steamId: 1778820 },
     { id: 8, title: "Persona 5 Royal", price: 59.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["rpg"], rating: 4.9, steamId: 1687950 },
-    { id: 9, title: "Street Fighter 6", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "fighting"], rating: 4.8, steamId: 1364780 },
-    { id: 10, title: "The Witcher 3: Wild Hunt", price: 29.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "rpg"], rating: 4.8, steamId: 292030 },
-    { id: 11, title: "Red Dead Redemption 2", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "rpg"], rating: 4.9, steamId: 1174180 },
-    { id: 12, title: "God of War", price: 49.99, platforms: ["pc", "ps"], genres: ["action", "rpg"], rating: 4.9, steamId: 1593500 },
-    { id: 13, title: "Horizon Zero Dawn", price: 49.99, platforms: ["pc", "ps"], genres: ["action", "rpg"], rating: 4.8, steamId: 1151640 },
-    { id: 14, title: "Spider-Man Remastered", price: 59.99, platforms: ["pc", "ps"], genres: ["action"], rating: 4.9, steamId: 1817040 },
-    { id: 15, title: "Resident Evil 4", price: 39.99, platforms: ["pc", "ps", "xbox"], genres: ["action"], rating: 4.8, steamId: 2050650 },
+    { id: 9, title: "Street Fighter 6", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["fighting"], rating: 4.8, steamId: 1364780 },
+    { id: 10, title: "The Witcher 3: Wild Hunt", price: 29.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "adventure", "rpg"], rating: 4.8, steamId: 292030 },
+    { id: 11, title: "Red Dead Redemption 2", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "adventure", "shooter"], rating: 4.9, steamId: 1174180 },
+    { id: 12, title: "God of War", price: 49.99, platforms: ["pc", "ps"], genres: ["action", "adventure"], rating: 4.9, steamId: 1593500 },
+    { id: 13, title: "Horizon Zero Dawn", price: 49.99, platforms: ["pc", "ps"], genres: ["action", "adventure", "rpg"], rating: 4.8, steamId: 1151640 },
+    { id: 14, title: "Spider-Man Remastered", price: 59.99, platforms: ["pc", "ps"], genres: ["action", "adventure"], rating: 4.9, steamId: 1817040, coverUrl: "https://upload.wikimedia.org/wikipedia/en/2/21/Marvel%27s_Spider-Man_-_Remastered_cover_art.jpg" },
+    { id: 15, title: "Resident Evil 4", price: 39.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "horror", "survival"], rating: 4.8, steamId: 2050650 },
     { id: 16, title: "Monster Hunter: World", price: 29.99, platforms: ["pc", "ps", "xbox"], genres: ["action", "rpg"], rating: 4.7, steamId: 582010 },
-    { id: 17, title: "Starfield", price: 69.99, platforms: ["pc", "xbox"], genres: ["rpg", "action"], rating: 4.0, steamId: 1716740 },
-    { id: 18, title: "Forza Horizon 5", price: 59.99, platforms: ["pc", "xbox"], genres: ["sports"], rating: 4.8, steamId: 1551360 },
-    { id: 19, title: "Halo Infinite", price: 59.99, platforms: ["pc", "xbox"], genres: ["action"], rating: 4.5, steamId: 1240440 },
-    { id: 20, title: "Death Stranding", price: 39.99, platforms: ["pc", "ps"], genres: ["action", "rpg"], rating: 4.6, steamId: 1850570 },
-    { id: 21, title: "Stardew Valley", price: 14.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["rpg", "strategy"], rating: 4.9, steamId: 413150 },
-    { id: 22, title: "Hades", price: 24.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "rpg"], rating: 4.9, steamId: 1145360 },
-    { id: 23, title: "Celeste", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action"], rating: 4.9, steamId: 504230 },
-    { id: 24, title: "Hollow Knight", price: 14.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action"], rating: 4.9, steamId: 367520 },
-    { id: 25, title: "Dead Cells", price: 24.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "rpg"], rating: 4.8, steamId: 588650 },
-    { id: 26, title: "No Man's Sky", price: 59.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "rpg"], rating: 4.5, steamId: 275850 },
-    { id: 27, title: "Terraria", price: 9.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "rpg"], rating: 4.9, steamId: 105600 },
-    { id: 28, title: "Left 4 Dead 2", price: 9.99, platforms: ["pc", "xbox"], genres: ["action"], rating: 4.9, steamId: 550 },
-    { id: 29, title: "Portal 2", price: 9.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "strategy"], rating: 4.9, steamId: 620 },
-    { id: 30, title: "Half-Life: Alyx", price: 59.99, platforms: ["pc"], genres: ["action"], rating: 4.9, steamId: 546560 }
+    { id: 17, title: "Starfield", price: 69.99, platforms: ["pc", "xbox"], genres: ["rpg", "shooter", "adventure"], rating: 4.0, steamId: 1716740 },
+    { id: 18, title: "Forza Horizon 5", price: 59.99, platforms: ["pc", "xbox"], genres: ["sports", "racing"], rating: 4.8, steamId: 1551360 },
+    { id: 19, title: "Halo Infinite", price: 59.99, platforms: ["pc", "xbox"], genres: ["action", "shooter"], rating: 4.5, steamId: 1240440 },
+    { id: 20, title: "Death Stranding", price: 39.99, platforms: ["pc", "ps"], genres: ["action", "adventure", "survival"], rating: 4.6, steamId: 1850570 },
+    { id: 21, title: "Stardew Valley", price: 14.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["rpg", "indie", "strategy"], rating: 4.9, steamId: 413150 },
+    { id: 22, title: "Hades", price: 24.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "rpg", "indie"], rating: 4.9, steamId: 1145360 },
+    { id: 23, title: "Celeste", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "platformer", "indie"], rating: 4.9, steamId: 504230 },
+    { id: 24, title: "Hollow Knight", price: 14.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "adventure", "indie", "platformer"], rating: 4.9, steamId: 367520 },
+    { id: 25, title: "Dead Cells", price: 24.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "indie", "platformer"], rating: 4.8, steamId: 588650 },
+    { id: 26, title: "No Man's Sky", price: 59.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "adventure", "survival"], rating: 4.5, steamId: 275850 },
+    { id: 27, title: "Terraria", price: 9.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["action", "adventure", "survival", "indie"], rating: 4.9, steamId: 105600 },
+    { id: 28, title: "Left 4 Dead 2", price: 9.99, platforms: ["pc", "xbox"], genres: ["action", "shooter", "horror", "survival"], rating: 4.9, steamId: 550 },
+    { id: 29, title: "Portal 2", price: 9.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["puzzle", "adventure", "strategy"], rating: 4.9, steamId: 620 },
+    { id: 30, title: "Half-Life: Alyx", price: 59.99, platforms: ["pc"], genres: ["action", "shooter", "adventure"], rating: 4.9, steamId: 546560 },
+    { id: 31, title: "The Legend of Zelda: Tears of the Kingdom", price: 69.99, platforms: ["sw"], genres: ["action", "adventure", "rpg"], rating: 5.0, coverUrl: "https://placehold.co/600x900/e60012/white?text=Zelda:+Tears+of+the+Kingdom", desc: "Embárcate en una aventura épica que te llevará a los cielos y a las profundidades de Hyrule. Usa nuevas habilidades para construir vehículos y resolver puzles.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Zelda:+Tears+of+the+Kingdom", "https://placehold.co/1920x1080/e60012/white?text=Zelda:+Tears+of+the+Kingdom"] },
+    { id: 32, title: "Super Mario Bros. Wonder", price: 59.99, platforms: ["sw"], genres: ["platformer", "action"], rating: 4.9, coverUrl: "https://placehold.co/600x900/e60012/white?text=Super+Mario+Bros.+Wonder", desc: "La evolución de la diversión de Super Mario está aquí. Salta al Reino Flor y maravíllate con los efectos impredecibles de las Flores Maravilla.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Super+Mario+Bros.+Wonder", "https://placehold.co/1920x1080/e60012/white?text=Super+Mario+Bros.+Wonder"] },
+    { id: 33, title: "Mario Kart 8 Deluxe", price: 59.99, platforms: ["sw"], genres: ["racing"], rating: 4.8, coverUrl: "https://placehold.co/600x900/e60012/white?text=Mario+Kart+8+Deluxe", desc: "¡Calienta motores en la versión definitiva de Mario Kart 8! Juega en multijugador local o en línea con todos los personajes y pistas de la franquicia.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Mario+Kart+8+Deluxe", "https://placehold.co/1920x1080/e60012/white?text=Mario+Kart+8+Deluxe"] },
+    { id: 34, title: "Animal Crossing: New Horizons", price: 59.99, platforms: ["sw"], genres: ["indie", "strategy"], rating: 4.9, coverUrl: "https://placehold.co/600x900/e60012/white?text=Animal+Crossing:+New+Horizons", desc: "Escapa a una isla desierta y crea tu propio paraíso mientras exploras, creas y personalizas tu vida isleña. Haz nuevos amigos y disfruta al máximo.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Animal+Crossing:+New+Horizons", "https://placehold.co/1920x1080/e60012/white?text=Animal+Crossing:+New+Horizons"] },
+    { id: 35, title: "Super Smash Bros. Ultimate", price: 59.99, platforms: ["sw"], genres: ["fighting", "action"], rating: 4.9, coverUrl: "https://upload.wikimedia.org/wikipedia/en/5/50/Super_Smash_Bros._Ultimate.jpg", desc: "¡Todos están aquí! El mayor crossover de los videojuegos se reúne en un combate de lucha espectacular con decenas de personajes icónicos.", screenshots: ["https://upload.wikimedia.org/wikipedia/en/5/50/Super_Smash_Bros._Ultimate.jpg", "https://upload.wikimedia.org/wikipedia/en/5/50/Super_Smash_Bros._Ultimate.jpg"] },
+    { id: 36, title: "Splatoon 3", price: 59.99, platforms: ["sw"], genres: ["shooter", "action"], rating: 4.8, coverUrl: "https://placehold.co/600x900/e60012/white?text=Splatoon+3", desc: "¡Entra en la región de Tintelia y pringa a tus rivales en frenéticos combates territoriales 4v4! Sumérgete en su modo historia o cooperativo.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Splatoon+3", "https://placehold.co/1920x1080/e60012/white?text=Splatoon+3"] },
+    { id: 37, title: "Metroid Dread", price: 59.99, platforms: ["sw"], genres: ["action", "adventure", "platformer"], rating: 4.9, coverUrl: "https://placehold.co/600x900/e60012/white?text=Metroid+Dread", desc: "Samus Aran se enfrenta a una terrorífica amenaza mecánica en el planeta ZDR. Explora un laberinto implacable en esta esperada secuela 2D.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Metroid+Dread", "https://placehold.co/1920x1080/e60012/white?text=Metroid+Dread"] },
+    { id: 38, title: "Xenoblade Chronicles 3", price: 59.99, platforms: ["sw"], genres: ["rpg", "adventure"], rating: 4.8, coverUrl: "https://placehold.co/600x900/e60012/white?text=Xenoblade+Chronicles+3", desc: "Únete a Noah, Mio y sus amigos en su viaje a través de enormes paisajes, batallas espectaculares y una conmovedora historia en el mundo de Aionios.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Xenoblade+Chronicles+3", "https://placehold.co/1920x1080/e60012/white?text=Xenoblade+Chronicles+3"] },
+    { id: 39, title: "Fire Emblem Engage", price: 59.99, platforms: ["sw"], genres: ["strategy", "rpg"], rating: 4.7, coverUrl: "https://placehold.co/600x900/e60012/white?text=Fire+Emblem+Engage", desc: "Invoca a héroes legendarios de entregas pasadas para detener al Dragón Caído en combates tácticos desafiantes y altamente estratégicos.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Fire+Emblem+Engage", "https://placehold.co/1920x1080/e60012/white?text=Fire+Emblem+Engage"] },
+    { id: 40, title: "Pikmin 4", price: 59.99, platforms: ["sw"], genres: ["strategy", "puzzle", "adventure"], rating: 4.8, coverUrl: "https://placehold.co/600x900/e60012/white?text=Pikmin+4", desc: "Guía a estas simpáticas criaturas vegetales y rescata a exploradores perdidos mientras organizas expediciones en un planeta misterioso.", screenshots: ["https://placehold.co/1920x1080/e60012/white?text=Pikmin+4", "https://placehold.co/1920x1080/e60012/white?text=Pikmin+4"] },
+    { id: 41, title: "Sid Meier's Civilization VI", price: 59.99, platforms: ["pc"], genres: ["strategy"], rating: 4.8, steamId: 289070 },
+    { id: 42, title: "Age of Empires II: Definitive Edition", price: 19.99, platforms: ["pc", "xbox"], genres: ["strategy"], rating: 4.9, steamId: 813780 },
+    { id: 43, title: "XCOM 2", price: 49.99, platforms: ["pc", "ps", "xbox"], genres: ["strategy", "rpg"], rating: 4.8, steamId: 268500 },
+    { id: 44, title: "Stellaris", price: 39.99, platforms: ["pc", "ps", "xbox"], genres: ["strategy"], rating: 4.8, steamId: 281990 },
+    { id: 45, title: "Crusader Kings III", price: 49.99, platforms: ["pc", "ps", "xbox"], genres: ["strategy", "rpg"], rating: 4.9, steamId: 1158310 },
+    { id: 46, title: "Destiny 2", price: 0.00, platforms: ["pc", "ps", "xbox"], genres: ["shooter", "action", "rpg"], rating: 4.5, steamId: 1085660 },
+    { id: 47, title: "Apex Legends", price: 0.00, platforms: ["pc", "ps", "xbox", "sw"], genres: ["shooter", "action"], rating: 4.6, steamId: 1172470 },
+    { id: 48, title: "Tom Clancy's Rainbow Six Siege", price: 19.99, platforms: ["pc", "ps", "xbox"], genres: ["shooter", "strategy"], rating: 4.7, steamId: 359550 },
+    { id: 49, title: "Call of Duty", price: 69.99, platforms: ["pc", "ps", "xbox"], genres: ["shooter", "action"], rating: 4.0, steamId: 1938090 },
+    { id: 50, title: "HELLDIVERS 2", price: 39.99, platforms: ["pc", "ps"], genres: ["shooter", "action"], rating: 4.9, steamId: 2535030 },
+    { id: 51, title: "EA SPORTS FC 24", price: 69.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["sports"], rating: 4.2, steamId: 2195250 },
+    { id: 52, title: "NBA 2K24", price: 59.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["sports"], rating: 4.0, steamId: 2338770 },
+    { id: 53, title: "Rocket League", price: 0.00, platforms: ["pc", "ps", "xbox", "sw"], genres: ["sports", "racing"], rating: 4.8, steamId: 252950 },
+    { id: 54, title: "Assetto Corsa", price: 19.99, platforms: ["pc", "ps", "xbox"], genres: ["racing", "sports"], rating: 4.8, steamId: 244210 },
+    { id: 55, title: "DiRT Rally 2.0", price: 19.99, platforms: ["pc", "ps", "xbox"], genres: ["racing", "sports"], rating: 4.8, steamId: 690790 },
+    { id: 56, title: "Need for Speed Heat", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["racing", "action"], rating: 4.6, steamId: 1222680 },
+    { id: 57, title: "BeamNG.drive", price: 24.99, platforms: ["pc"], genres: ["racing", "indie"], rating: 4.9, steamId: 284160 },
+    { id: 58, title: "Mortal Kombat 1", price: 69.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["fighting", "action"], rating: 4.6, steamId: 1971870 },
+    { id: 59, title: "Guilty Gear -Strive-", price: 39.99, platforms: ["pc", "ps", "xbox"], genres: ["fighting", "action"], rating: 4.8, steamId: 1384160 },
+    { id: 60, title: "DRAGON BALL FighterZ", price: 59.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["fighting", "action"], rating: 4.8, steamId: 678950 },
+    { id: 61, title: "Brawlhalla", price: 0.00, platforms: ["pc", "ps", "xbox", "sw"], genres: ["fighting", "indie", "platformer"], rating: 4.8, steamId: 341050 },
+    { id: 62, title: "Injustice 2", price: 49.99, platforms: ["pc", "ps", "xbox"], genres: ["fighting", "action"], rating: 4.7, steamId: 627270 },
+    { id: 63, title: "Outlast", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["horror", "adventure"], rating: 4.8, steamId: 238320 },
+    { id: 64, title: "Amnesia: The Dark Descent", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["horror", "puzzle"], rating: 4.8, steamId: 57300 },
+    { id: 65, title: "Phasmophobia", price: 13.99, platforms: ["pc", "ps", "xbox"], genres: ["horror", "indie", "survival"], rating: 4.9, steamId: 739630 },
+    { id: 66, title: "Dead Space (2023)", price: 59.99, platforms: ["pc", "ps", "xbox"], genres: ["horror", "action", "shooter"], rating: 4.9, steamId: 1693980 },
+    { id: 67, title: "Rust", price: 39.99, platforms: ["pc", "ps", "xbox"], genres: ["survival", "action", "shooter"], rating: 4.8, steamId: 252490 },
+    { id: 68, title: "ARK: Survival Evolved", price: 14.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["survival", "action", "adventure"], rating: 4.6, steamId: 346110 },
+    { id: 69, title: "The Forest", price: 19.99, platforms: ["pc", "ps"], genres: ["survival", "horror", "adventure"], rating: 4.8, steamId: 242760 },
+    { id: 70, title: "Subnautica", price: 29.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["survival", "adventure", "indie"], rating: 4.9, steamId: 264710 },
+    { id: 71, title: "Ori and the Will of the Wisps", price: 29.99, platforms: ["pc", "xbox", "sw"], genres: ["platformer", "adventure", "indie"], rating: 4.9, steamId: 1057090 },
+    { id: 72, title: "Cuphead", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["platformer", "indie", "action"], rating: 4.9, steamId: 268910 },
+    { id: 73, title: "Crash Bandicoot N. Sane Trilogy", price: 39.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["platformer", "action"], rating: 4.8, steamId: 731490 },
+    { id: 74, title: "Spelunky 2", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["platformer", "indie"], rating: 4.8, steamId: 418530 },
+    { id: 75, title: "The Witness", price: 39.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["puzzle", "indie", "adventure"], rating: 4.7, steamId: 210970 },
+    { id: 76, title: "Baba Is You", price: 14.99, platforms: ["pc", "sw"], genres: ["puzzle", "indie"], rating: 4.9, steamId: 736260 },
+    { id: 77, title: "The Talos Principle 2", price: 29.99, platforms: ["pc", "ps", "xbox"], genres: ["puzzle", "adventure"], rating: 4.9, steamId: 835960 },
+    { id: 78, title: "Unpacking", price: 19.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["puzzle", "indie"], rating: 4.8, steamId: 1135690 },
+    { id: 79, title: "Undertale", price: 9.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["indie", "rpg"], rating: 4.9, steamId: 391540 },
+    { id: 80, title: "Slay the Spire", price: 24.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["indie", "strategy", "rpg"], rating: 4.9, steamId: 646570 },
+    { id: 81, title: "Disco Elysium", price: 39.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["indie", "rpg", "adventure"], rating: 4.9, steamId: 632470 },
+    { id: 82, title: "Outer Wilds", price: 24.99, platforms: ["pc", "ps", "xbox", "sw"], genres: ["indie", "adventure", "puzzle"], rating: 4.9, steamId: 1032750 },
+    { id: 83, title: "Factorio", price: 35.00, platforms: ["pc", "sw"], genres: ["indie", "strategy", "survival"], rating: 4.9, steamId: 427520 }
 ];
 
 // Helper to construct Steam image URLs
@@ -117,14 +170,14 @@ function showNotification(title, message, type = 'success') {
     
     // Iconos según tipo
     const icons = {
-        success: '✅',
-        info: 'ℹ️',
-        warning: '⚠️',
-        error: '❌'
+        success: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>',
+        info: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>',
+        warning: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" y1="9" x2="12" y2="13"></line><line x1="12" y1="17" x2="12.01" y2="17"></line></svg>',
+        error: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#ef4444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="15" y1="9" x2="9" y2="15"></line><line x1="9" y1="9" x2="15" y2="15"></line></svg>'
     };
 
     toast.innerHTML = `
-        <div class="toast-icon">${icons[type] || '🔔'}</div>
+        <div class="toast-icon" style="display:flex; align-items:center;">${icons[type] || '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"></path><path d="M13.73 21a2 2 0 0 1-3.46 0"></path></svg>'}</div>
         <div class="toast-content">
             <div class="toast-title">${title}</div>
             <div class="toast-msg">${message}</div>
@@ -309,7 +362,7 @@ function initCarousel() {
             heroGames.push({
                 ...gameItem,
                 // Override background specifically for carousel to use local 16:9 images
-                heroBgUrl: id === 991 ? 'Eneba-Clone/images/pokemon_za.png' : (id === 992 ? 'Eneba-Clone/images/re9.png' : 'Eneba-Clone/images/absolum.png'),
+                heroBgUrl: id === 991 ? 'images/pokemon_za.png' : (id === 992 ? 'images/re9.png' : 'images/absolum.png'),
                 heroTag: localTags[idx],
                 heroColor: localColors[idx],
                 heroDesc: localDescs[idx]
@@ -434,7 +487,7 @@ function setupModals() {
 }
 
 window.openGameModal = function(game) {
-    let desc = "Descubre un mundo épico de posibilidades en " + game.title + ". Disfruta de la experiencia definitiva en consolas de nueva generación o PC con tasas de fotogramas altísimas y un apartado visual soberbio que corta el aliento. ¡No esperes a que te lo cuenten y sumérgete hoy mismo!";
+    let desc = game.desc || ("Descubre un mundo épico de posibilidades en " + game.title + ". Disfruta de la experiencia definitiva en consolas de nueva generación o PC con tasas de fotogramas altísimas y un apartado visual soberbio que corta el aliento. ¡No esperes a que te lo cuenten y sumérgete hoy mismo!");
     let finalScreenshots = game.screenshots || [];
 
     if (game.steamId && steamDataLocal[game.steamId]) {
